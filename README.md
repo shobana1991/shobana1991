@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Shobana Raja
 
-<!--
-**shobana1991/shobana1991** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Engineering Manager & Technical Lead** with 14 years in software, based in New Jersey.
 
-Here are some ideas to get you started:
+- **Leadership:** led two teams of 20+ engineers and helped engineers grow into tech leads
+- **Technical lead:** led React, Next.js and Angular projects from design through release
+- **Front end:** React, Next.js, Angular, TypeScript, Web Components
+- **Architecture:** Nx monorepos, micro-frontends, design systems
+- **Focus:** web performance, accessibility, AI-assisted development with GitHub Copilot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my work has been in private client repositories.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/shobana-raja-btech)
